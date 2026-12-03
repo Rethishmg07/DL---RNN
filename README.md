@@ -1,4 +1,4 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d7ecbbd3-6fc3-49b3-b107-a96b58849ff4" /># DL- Developing a Recurrent Neural Network Model for Stock Prediction
+# DL- Developing a Recurrent Neural Network Model for Stock Prediction
 
 
 ### Name: M.G.RETHISH
